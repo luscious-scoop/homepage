@@ -25,10 +25,6 @@ svg {
 }
 
 body {
-	display: flex;
-	flex-direction: column;
-	align-items: center;
-	gap: 40px;
 	background: #0891b3;
 	background: linear-gradient(
 		169deg,
