@@ -114,10 +114,17 @@ figcaption {
 	background-color: #4ba1d2;
 }
 
+main {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	align-items: center;
+}
+
 main h2 {
 	text-align: center;
 
-	font-size: calc(2vw + 2rem);
+	font-size: calc(1vw + 2rem);
 }
 
 .link-icons img {
@@ -135,6 +142,7 @@ main h2 {
 	width: 100%;
 	display: grid;
 	grid-template-columns: 250px;
+	justify-content: center;
 	gap: 30px;
 }
 
@@ -269,11 +277,15 @@ footer h2 {
 	}
 
 	.projects-container {
-		grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+		grid-template-columns: repeat(2, 350px);
 	}
 
+	.project-img {
+		height: 350px;
+		text-align: center;
+	}
 	.link-icons img {
-		width: 20%;
+		width: 38px;
 	}
 	.project-links p {
 		font-size: 2rem;
@@ -330,6 +342,10 @@ footer h2 {
 @media (min-width: 1200px) {
 	footer {
 		align-items: center;
+	}
+
+	.projects-container {
+		grid-template-columns: repeat(3, 350px);
 	}
 
 	footer h2 {
