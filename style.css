@@ -339,7 +339,7 @@ footer h2 {
 	}
 }
 
-@media (min-width: 992px) {
+@media (min-width: 960px) {
 	footer {
 		justify-content: space-evenly;
 		padding: 24px;
