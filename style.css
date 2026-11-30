@@ -416,18 +416,21 @@ footer h2 {
 		align-items: center;
 	}
 
+	.footer-img {
+		width: 40vw;
+	}
 	.projects-container {
 		grid-template-columns: repeat(3, 350px);
 	}
 
 	footer h2 {
-		font-size: 2rem;
+		font-size: calc(1.5rem + 1vw);
 	}
 	.contact-container p {
-		font-size: 1.5rem;
+		font-size: calc(1.2rem + 0.5vw);
 	}
 
 	.contact-container ul {
-		font-size: 1.2rem;
+		font-size: calc(1.1rem + 0.8vw);
 	}
 }
