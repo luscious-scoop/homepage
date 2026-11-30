@@ -1,7 +1,7 @@
 :root {
 	--header-img-width-mobile: 80vw;
 	--header-img-tablet-width: 35vw;
-	--header-img-desktop-width: 15vw;
+	--header-img-desktop-width: 20vw;
 }
 
 *,
@@ -367,6 +367,51 @@ footer h2 {
 }
 
 @media (min-width: 1200px) {
+	header {
+		margin-top: 50px;
+		display: flex;
+		padding: 0;
+
+		gap: 18px;
+	}
+	figure {
+		width: var(--header-img-desktop-width);
+		float: none;
+		margin-right: 30px;
+		position: relative;
+	}
+
+	figure img {
+		position: static;
+		transform: translate(0) scale(1.2);
+	}
+
+	figcaption {
+		width: 100%;
+		font-size: 2.8rem;
+		top: 0;
+		left: 0;
+		display: flex;
+		align-items: flex-end;
+		transform: translateY(30px);
+
+		text-align: center;
+	}
+	.header-text-links h1 {
+		font-size: calc(1rem + 2vw);
+		text-align: center;
+	}
+
+	.header-text-links p {
+		font-size: calc(1rem + 1vw);
+		text-align: left;
+	}
+
+	.header-text-links {
+		display: flex;
+		flex-direction: column;
+	}
+
 	footer {
 		align-items: center;
 	}
