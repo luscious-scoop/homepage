@@ -283,9 +283,6 @@ footer h2 {
 		display: block;
 	}
 
-	.project-img {
-		font-size: calc(0.8rem + 1vw);
-	}
 	.header-text-links h1 {
 		font-size: calc(1rem + 4vw);
 		text-align: center;
@@ -311,6 +308,8 @@ footer h2 {
 	.project-img {
 		height: 350px;
 		text-align: center;
+
+		font-size: 4rem;
 	}
 	.link-icons img {
 		width: 38px;
